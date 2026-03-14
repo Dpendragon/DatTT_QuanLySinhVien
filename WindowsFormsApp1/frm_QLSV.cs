@@ -27,7 +27,7 @@ namespace WindowsFormsApp1
                                s.MaSV,
                                s.TenSV,
                                s.NgaySinh,
-                               s.MaLop,
+                               s.Lop,
                            };
             dgv_DSSV.DataSource = students.ToList();
         }
@@ -51,6 +51,11 @@ namespace WindowsFormsApp1
             this.Hide();
             frm_Login frm = new frm_Login();
             frm.Show();
+        }
+
+        private void btn_Sua_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
