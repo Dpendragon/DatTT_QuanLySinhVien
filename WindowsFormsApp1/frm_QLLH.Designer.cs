@@ -29,6 +29,8 @@
         private void InitializeComponent()
         {
             this.splitContainer1 = new System.Windows.Forms.SplitContainer();
+            this.txb_siSo = new System.Windows.Forms.TextBox();
+            this.lbl_siSo = new System.Windows.Forms.Label();
             this.tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
             this.btn_them = new System.Windows.Forms.Button();
             this.btn_LamMoi = new System.Windows.Forms.Button();
@@ -44,8 +46,6 @@
             this.pnl_function = new System.Windows.Forms.Panel();
             this.txb_SearchLH = new System.Windows.Forms.TextBox();
             this.ptb_Search = new System.Windows.Forms.PictureBox();
-            this.txb_siSo = new System.Windows.Forms.TextBox();
-            this.lbl_siSo = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.splitContainer1)).BeginInit();
             this.splitContainer1.Panel1.SuspendLayout();
             this.splitContainer1.Panel2.SuspendLayout();
@@ -84,6 +84,25 @@
             this.splitContainer1.SplitterDistance = 307;
             this.splitContainer1.TabIndex = 2;
             // 
+            // txb_siSo
+            // 
+            this.txb_siSo.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.txb_siSo.Location = new System.Drawing.Point(9, 229);
+            this.txb_siSo.Name = "txb_siSo";
+            this.txb_siSo.Size = new System.Drawing.Size(283, 26);
+            this.txb_siSo.TabIndex = 20;
+            // 
+            // lbl_siSo
+            // 
+            this.lbl_siSo.AutoSize = true;
+            this.lbl_siSo.Font = new System.Drawing.Font("Times New Roman", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_siSo.Location = new System.Drawing.Point(7, 201);
+            this.lbl_siSo.Name = "lbl_siSo";
+            this.lbl_siSo.Size = new System.Drawing.Size(59, 25);
+            this.lbl_siSo.TabIndex = 19;
+            this.lbl_siSo.Text = "Sĩ Số";
+            // 
             // tableLayoutPanel1
             // 
             this.tableLayoutPanel1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left) 
@@ -107,13 +126,13 @@
             // 
             this.btn_them.BackColor = System.Drawing.Color.Lime;
             this.btn_them.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.btn_them.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_them.Location = new System.Drawing.Point(3, 3);
             this.btn_them.Name = "btn_them";
             this.btn_them.Size = new System.Drawing.Size(135, 44);
             this.btn_them.TabIndex = 1;
             this.btn_them.Text = "Thêm";
             this.btn_them.UseVisualStyleBackColor = false;
+            this.btn_them.Click += new System.EventHandler(this.btn_them_Click);
             // 
             // btn_LamMoi
             // 
@@ -125,6 +144,7 @@
             this.btn_LamMoi.TabIndex = 15;
             this.btn_LamMoi.Text = "Làm mới";
             this.btn_LamMoi.UseVisualStyleBackColor = false;
+            this.btn_LamMoi.Click += new System.EventHandler(this.btn_LamMoi_Click);
             // 
             // btn_Xoa
             // 
@@ -136,6 +156,7 @@
             this.btn_Xoa.TabIndex = 3;
             this.btn_Xoa.Text = "Xoá";
             this.btn_Xoa.UseVisualStyleBackColor = false;
+            this.btn_Xoa.Click += new System.EventHandler(this.btn_Xoa_Click);
             // 
             // btn_Sua
             // 
@@ -147,6 +168,7 @@
             this.btn_Sua.TabIndex = 2;
             this.btn_Sua.Text = "Sửa";
             this.btn_Sua.UseVisualStyleBackColor = false;
+            this.btn_Sua.Click += new System.EventHandler(this.btn_Sua_Click);
             // 
             // btn_QLSV
             // 
@@ -159,6 +181,7 @@
             this.btn_QLSV.TabIndex = 16;
             this.btn_QLSV.Text = "Quản lý Sinh viên";
             this.btn_QLSV.UseVisualStyleBackColor = false;
+            this.btn_QLSV.Click += new System.EventHandler(this.btn_QLSV_Click);
             // 
             // txb_tenLop
             // 
@@ -219,6 +242,7 @@
             this.dgv_DSLH.RowTemplate.Height = 28;
             this.dgv_DSLH.Size = new System.Drawing.Size(617, 615);
             this.dgv_DSLH.TabIndex = 1;
+            this.dgv_DSLH.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgv_DSLH_CellClick);
             // 
             // pnl_function
             // 
@@ -250,25 +274,7 @@
             this.ptb_Search.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.ptb_Search.TabIndex = 0;
             this.ptb_Search.TabStop = false;
-            // 
-            // txb_siSo
-            // 
-            this.txb_siSo.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.txb_siSo.Location = new System.Drawing.Point(9, 229);
-            this.txb_siSo.Name = "txb_siSo";
-            this.txb_siSo.Size = new System.Drawing.Size(283, 26);
-            this.txb_siSo.TabIndex = 20;
-            // 
-            // lbl_siSo
-            // 
-            this.lbl_siSo.AutoSize = true;
-            this.lbl_siSo.Font = new System.Drawing.Font("Times New Roman", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_siSo.Location = new System.Drawing.Point(7, 201);
-            this.lbl_siSo.Name = "lbl_siSo";
-            this.lbl_siSo.Size = new System.Drawing.Size(59, 25);
-            this.lbl_siSo.TabIndex = 19;
-            this.lbl_siSo.Text = "Sĩ Số";
+            this.ptb_Search.Click += new System.EventHandler(this.ptb_Search_Click);
             // 
             // frm_QLLH
             // 
@@ -278,6 +284,7 @@
             this.Controls.Add(this.splitContainer1);
             this.Name = "frm_QLLH";
             this.Text = "frm_QLLH";
+            this.Load += new System.EventHandler(this.frm_QLLH_Load);
             this.splitContainer1.Panel1.ResumeLayout(false);
             this.splitContainer1.Panel1.PerformLayout();
             this.splitContainer1.Panel2.ResumeLayout(false);

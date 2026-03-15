@@ -115,13 +115,14 @@
             // 
             this.btn_them.BackColor = System.Drawing.Color.Lime;
             this.btn_them.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.btn_them.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btn_them.ForeColor = System.Drawing.SystemColors.ControlText;
             this.btn_them.Location = new System.Drawing.Point(3, 3);
             this.btn_them.Name = "btn_them";
             this.btn_them.Size = new System.Drawing.Size(135, 44);
             this.btn_them.TabIndex = 1;
             this.btn_them.Text = "Thêm";
             this.btn_them.UseVisualStyleBackColor = false;
+            this.btn_them.Click += new System.EventHandler(this.btn_them_Click);
             // 
             // btn_LamMoi
             // 
@@ -133,6 +134,7 @@
             this.btn_LamMoi.TabIndex = 15;
             this.btn_LamMoi.Text = "Làm mới";
             this.btn_LamMoi.UseVisualStyleBackColor = false;
+            this.btn_LamMoi.Click += new System.EventHandler(this.btn_LamMoi_Click);
             // 
             // btn_Xoa
             // 
@@ -144,6 +146,7 @@
             this.btn_Xoa.TabIndex = 3;
             this.btn_Xoa.Text = "Xoá";
             this.btn_Xoa.UseVisualStyleBackColor = false;
+            this.btn_Xoa.Click += new System.EventHandler(this.btn_Xoa_Click);
             // 
             // btn_Sua
             // 
@@ -155,6 +158,7 @@
             this.btn_Sua.TabIndex = 2;
             this.btn_Sua.Text = "Sửa";
             this.btn_Sua.UseVisualStyleBackColor = false;
+            this.btn_Sua.Click += new System.EventHandler(this.btn_Sua_Click);
             // 
             // cmb_Lop
             // 
@@ -177,6 +181,7 @@
             this.btn_QLLH.TabIndex = 16;
             this.btn_QLLH.Text = "Quản lý Lớp học";
             this.btn_QLLH.UseVisualStyleBackColor = false;
+            this.btn_QLLH.Click += new System.EventHandler(this.btn_QLLH_Click);
             // 
             // cmb_gioitinh
             // 
@@ -198,6 +203,7 @@
             this.dt_ngaysinh.Size = new System.Drawing.Size(283, 26);
             this.dt_ngaysinh.TabIndex = 13;
             this.dt_ngaysinh.Value = new System.DateTime(2026, 3, 14, 0, 0, 0, 0);
+            this.dt_ngaysinh.ValueChanged += new System.EventHandler(this.dt_ngaysinh_ValueChanged);
             // 
             // txb_hoten
             // 
@@ -288,6 +294,7 @@
             this.dgv_DSSV.RowTemplate.Height = 28;
             this.dgv_DSSV.Size = new System.Drawing.Size(588, 596);
             this.dgv_DSSV.TabIndex = 1;
+            this.dgv_DSSV.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgv_DSSV_CellClick);
             // 
             // pnl_function
             // 
@@ -319,6 +326,7 @@
             this.ptb_Search.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.ptb_Search.TabIndex = 0;
             this.ptb_Search.TabStop = false;
+            this.ptb_Search.Click += new System.EventHandler(this.ptb_Search_Click);
             // 
             // frm_QLSV
             // 
@@ -328,6 +336,7 @@
             this.Controls.Add(this.splitContainer1);
             this.Name = "frm_QLSV";
             this.Text = "frm_QLSV";
+            this.Load += new System.EventHandler(this.frm_QLSV_Load);
             this.splitContainer1.Panel1.ResumeLayout(false);
             this.splitContainer1.Panel1.PerformLayout();
             this.splitContainer1.Panel2.ResumeLayout(false);
