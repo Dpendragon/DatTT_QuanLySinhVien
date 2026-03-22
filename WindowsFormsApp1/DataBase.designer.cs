@@ -106,7 +106,7 @@ namespace WindowsFormsApp1
 		
 		private string _TenLop;
 		
-		private System.Nullable<int> _SiSo;
+		private string _GhiChu;
 		
 		private EntitySet<SinhVien> _SinhViens;
 		
@@ -118,8 +118,8 @@ namespace WindowsFormsApp1
     partial void OnMaLopChanged();
     partial void OnTenLopChanging(string value);
     partial void OnTenLopChanged();
-    partial void OnSiSoChanging(System.Nullable<int> value);
-    partial void OnSiSoChanged();
+    partial void OnGhiChuChanging(string value);
+    partial void OnGhiChuChanged();
     #endregion
 		
 		public LopHoc()
@@ -148,7 +148,7 @@ namespace WindowsFormsApp1
 			}
 		}
 		
-		[global::System.Data.Linq.Mapping.ColumnAttribute(Storage="_TenLop", DbType="NVarChar(100) NOT NULL", CanBeNull=false)]
+		[global::System.Data.Linq.Mapping.ColumnAttribute(Storage="_TenLop", DbType="NVarChar(20) NOT NULL", CanBeNull=false)]
 		public string TenLop
 		{
 			get
@@ -168,22 +168,22 @@ namespace WindowsFormsApp1
 			}
 		}
 		
-		[global::System.Data.Linq.Mapping.ColumnAttribute(Storage="_SiSo", DbType="Int")]
-		public System.Nullable<int> SiSo
+		[global::System.Data.Linq.Mapping.ColumnAttribute(Storage="_GhiChu", DbType="NVarChar(100)")]
+		public string GhiChu
 		{
 			get
 			{
-				return this._SiSo;
+				return this._GhiChu;
 			}
 			set
 			{
-				if ((this._SiSo != value))
+				if ((this._GhiChu != value))
 				{
-					this.OnSiSoChanging(value);
+					this.OnGhiChuChanging(value);
 					this.SendPropertyChanging();
-					this._SiSo = value;
-					this.SendPropertyChanged("SiSo");
-					this.OnSiSoChanged();
+					this._GhiChu = value;
+					this.SendPropertyChanged("GhiChu");
+					this.OnGhiChuChanged();
 				}
 			}
 		}

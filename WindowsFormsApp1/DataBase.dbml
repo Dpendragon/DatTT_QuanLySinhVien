@@ -3,8 +3,8 @@
   <Table Name="dbo.LopHoc" Member="LopHocs">
     <Type Name="LopHoc">
       <Column Name="MaLop" Type="System.String" DbType="VarChar(20) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
-      <Column Name="TenLop" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
-      <Column Name="SiSo" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TenLop" Type="System.String" DbType="NVarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="GhiChu" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
       <Association Name="LopHoc_SinhVien" Member="SinhViens" ThisKey="MaLop" OtherKey="Lop" Type="SinhVien" />
     </Type>
   </Table>

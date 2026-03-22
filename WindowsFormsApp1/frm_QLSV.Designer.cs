@@ -89,7 +89,7 @@
             this.splitContainer1.Panel2.Controls.Add(this.dgv_DSSV);
             this.splitContainer1.Panel2.Controls.Add(this.pnl_function);
             this.splitContainer1.Size = new System.Drawing.Size(899, 648);
-            this.splitContainer1.SplitterDistance = 307;
+            this.splitContainer1.SplitterDistance = 311;
             this.splitContainer1.TabIndex = 3;
             // 
             // tableLayoutPanel1
@@ -108,7 +108,7 @@
             this.tableLayoutPanel1.RowCount = 2;
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
-            this.tableLayoutPanel1.Size = new System.Drawing.Size(282, 100);
+            this.tableLayoutPanel1.Size = new System.Drawing.Size(286, 100);
             this.tableLayoutPanel1.TabIndex = 18;
             // 
             // btn_them
@@ -118,7 +118,7 @@
             this.btn_them.ForeColor = System.Drawing.SystemColors.ControlText;
             this.btn_them.Location = new System.Drawing.Point(3, 3);
             this.btn_them.Name = "btn_them";
-            this.btn_them.Size = new System.Drawing.Size(135, 44);
+            this.btn_them.Size = new System.Drawing.Size(137, 44);
             this.btn_them.TabIndex = 1;
             this.btn_them.Text = "Thêm";
             this.btn_them.UseVisualStyleBackColor = false;
@@ -128,9 +128,9 @@
             // 
             this.btn_LamMoi.BackColor = System.Drawing.Color.LightGray;
             this.btn_LamMoi.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.btn_LamMoi.Location = new System.Drawing.Point(144, 53);
+            this.btn_LamMoi.Location = new System.Drawing.Point(146, 53);
             this.btn_LamMoi.Name = "btn_LamMoi";
-            this.btn_LamMoi.Size = new System.Drawing.Size(135, 44);
+            this.btn_LamMoi.Size = new System.Drawing.Size(137, 44);
             this.btn_LamMoi.TabIndex = 15;
             this.btn_LamMoi.Text = "Làm mới";
             this.btn_LamMoi.UseVisualStyleBackColor = false;
@@ -142,7 +142,7 @@
             this.btn_Xoa.Dock = System.Windows.Forms.DockStyle.Fill;
             this.btn_Xoa.Location = new System.Drawing.Point(3, 53);
             this.btn_Xoa.Name = "btn_Xoa";
-            this.btn_Xoa.Size = new System.Drawing.Size(135, 44);
+            this.btn_Xoa.Size = new System.Drawing.Size(137, 44);
             this.btn_Xoa.TabIndex = 3;
             this.btn_Xoa.Text = "Xoá";
             this.btn_Xoa.UseVisualStyleBackColor = false;
@@ -152,9 +152,9 @@
             // 
             this.btn_Sua.BackColor = System.Drawing.Color.Yellow;
             this.btn_Sua.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.btn_Sua.Location = new System.Drawing.Point(144, 3);
+            this.btn_Sua.Location = new System.Drawing.Point(146, 3);
             this.btn_Sua.Name = "btn_Sua";
-            this.btn_Sua.Size = new System.Drawing.Size(135, 44);
+            this.btn_Sua.Size = new System.Drawing.Size(137, 44);
             this.btn_Sua.TabIndex = 2;
             this.btn_Sua.Text = "Sửa";
             this.btn_Sua.UseVisualStyleBackColor = false;
@@ -167,7 +167,7 @@
             this.cmb_Lop.FormattingEnabled = true;
             this.cmb_Lop.Location = new System.Drawing.Point(9, 389);
             this.cmb_Lop.Name = "cmb_Lop";
-            this.cmb_Lop.Size = new System.Drawing.Size(282, 28);
+            this.cmb_Lop.Size = new System.Drawing.Size(286, 28);
             this.cmb_Lop.TabIndex = 17;
             // 
             // btn_QLLH
@@ -177,7 +177,7 @@
             this.btn_QLLH.BackColor = System.Drawing.Color.DodgerBlue;
             this.btn_QLLH.Location = new System.Drawing.Point(9, 561);
             this.btn_QLLH.Name = "btn_QLLH";
-            this.btn_QLLH.Size = new System.Drawing.Size(282, 50);
+            this.btn_QLLH.Size = new System.Drawing.Size(286, 50);
             this.btn_QLLH.TabIndex = 16;
             this.btn_QLLH.Text = "Quản lý Lớp học";
             this.btn_QLLH.UseVisualStyleBackColor = false;
@@ -190,7 +190,7 @@
             this.cmb_gioitinh.FormattingEnabled = true;
             this.cmb_gioitinh.Location = new System.Drawing.Point(9, 308);
             this.cmb_gioitinh.Name = "cmb_gioitinh";
-            this.cmb_gioitinh.Size = new System.Drawing.Size(282, 28);
+            this.cmb_gioitinh.Size = new System.Drawing.Size(286, 28);
             this.cmb_gioitinh.TabIndex = 14;
             // 
             // dt_ngaysinh
@@ -200,7 +200,7 @@
             this.dt_ngaysinh.Location = new System.Drawing.Point(9, 231);
             this.dt_ngaysinh.MaxDate = new System.DateTime(2026, 3, 14, 0, 0, 0, 0);
             this.dt_ngaysinh.Name = "dt_ngaysinh";
-            this.dt_ngaysinh.Size = new System.Drawing.Size(283, 26);
+            this.dt_ngaysinh.Size = new System.Drawing.Size(287, 26);
             this.dt_ngaysinh.TabIndex = 13;
             this.dt_ngaysinh.Value = new System.DateTime(2026, 3, 14, 0, 0, 0, 0);
             this.dt_ngaysinh.ValueChanged += new System.EventHandler(this.dt_ngaysinh_ValueChanged);
@@ -211,7 +211,7 @@
             | System.Windows.Forms.AnchorStyles.Right)));
             this.txb_hoten.Location = new System.Drawing.Point(9, 157);
             this.txb_hoten.Name = "txb_hoten";
-            this.txb_hoten.Size = new System.Drawing.Size(283, 26);
+            this.txb_hoten.Size = new System.Drawing.Size(287, 26);
             this.txb_hoten.TabIndex = 10;
             // 
             // txb_masv
@@ -220,7 +220,7 @@
             | System.Windows.Forms.AnchorStyles.Right)));
             this.txb_masv.Location = new System.Drawing.Point(9, 83);
             this.txb_masv.Name = "txb_masv";
-            this.txb_masv.Size = new System.Drawing.Size(283, 26);
+            this.txb_masv.Size = new System.Drawing.Size(287, 26);
             this.txb_masv.TabIndex = 12;
             // 
             // lbl_lop
@@ -292,7 +292,7 @@
             this.dgv_DSSV.Name = "dgv_DSSV";
             this.dgv_DSSV.RowHeadersWidth = 62;
             this.dgv_DSSV.RowTemplate.Height = 28;
-            this.dgv_DSSV.Size = new System.Drawing.Size(588, 596);
+            this.dgv_DSSV.Size = new System.Drawing.Size(584, 596);
             this.dgv_DSSV.TabIndex = 1;
             this.dgv_DSSV.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgv_DSSV_CellClick);
             // 
@@ -304,7 +304,7 @@
             this.pnl_function.Dock = System.Windows.Forms.DockStyle.Top;
             this.pnl_function.Location = new System.Drawing.Point(0, 0);
             this.pnl_function.Name = "pnl_function";
-            this.pnl_function.Size = new System.Drawing.Size(588, 52);
+            this.pnl_function.Size = new System.Drawing.Size(584, 52);
             this.pnl_function.TabIndex = 0;
             // 
             // txb_SearchSV

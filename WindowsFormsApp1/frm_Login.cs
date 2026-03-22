@@ -27,7 +27,7 @@ namespace WindowsFormsApp1
             {
                 MessageBox.Show("Login successful!");
                 this.Hide();
-                frm_QLSV frm = new frm_QLSV();
+                frm_main frm = new frm_main();
                 frm.ShowDialog();
                 this.Close();
             }

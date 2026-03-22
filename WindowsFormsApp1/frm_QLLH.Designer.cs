@@ -29,8 +29,8 @@
         private void InitializeComponent()
         {
             this.splitContainer1 = new System.Windows.Forms.SplitContainer();
-            this.txb_siSo = new System.Windows.Forms.TextBox();
-            this.lbl_siSo = new System.Windows.Forms.Label();
+            this.txb_ghiChu = new System.Windows.Forms.TextBox();
+            this.lbl_ghiChu = new System.Windows.Forms.Label();
             this.tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
             this.btn_them = new System.Windows.Forms.Button();
             this.btn_LamMoi = new System.Windows.Forms.Button();
@@ -66,8 +66,8 @@
             // splitContainer1.Panel1
             // 
             this.splitContainer1.Panel1.BackColor = System.Drawing.Color.Snow;
-            this.splitContainer1.Panel1.Controls.Add(this.txb_siSo);
-            this.splitContainer1.Panel1.Controls.Add(this.lbl_siSo);
+            this.splitContainer1.Panel1.Controls.Add(this.txb_ghiChu);
+            this.splitContainer1.Panel1.Controls.Add(this.lbl_ghiChu);
             this.splitContainer1.Panel1.Controls.Add(this.tableLayoutPanel1);
             this.splitContainer1.Panel1.Controls.Add(this.btn_QLSV);
             this.splitContainer1.Panel1.Controls.Add(this.txb_tenLop);
@@ -84,28 +84,28 @@
             this.splitContainer1.SplitterDistance = 307;
             this.splitContainer1.TabIndex = 2;
             // 
-            // txb_siSo
+            // txb_ghiChu
             // 
-            this.txb_siSo.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            this.txb_ghiChu.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.txb_siSo.Location = new System.Drawing.Point(9, 229);
-            this.txb_siSo.Name = "txb_siSo";
-            this.txb_siSo.Size = new System.Drawing.Size(283, 26);
-            this.txb_siSo.TabIndex = 20;
+            this.txb_ghiChu.Location = new System.Drawing.Point(9, 229);
+            this.txb_ghiChu.Name = "txb_ghiChu";
+            this.txb_ghiChu.Size = new System.Drawing.Size(283, 26);
+            this.txb_ghiChu.TabIndex = 20;
             // 
-            // lbl_siSo
+            // lbl_ghiChu
             // 
-            this.lbl_siSo.AutoSize = true;
-            this.lbl_siSo.Font = new System.Drawing.Font("Times New Roman", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_siSo.Location = new System.Drawing.Point(7, 201);
-            this.lbl_siSo.Name = "lbl_siSo";
-            this.lbl_siSo.Size = new System.Drawing.Size(59, 25);
-            this.lbl_siSo.TabIndex = 19;
-            this.lbl_siSo.Text = "Sĩ Số";
+            this.lbl_ghiChu.AutoSize = true;
+            this.lbl_ghiChu.Font = new System.Drawing.Font("Times New Roman", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_ghiChu.Location = new System.Drawing.Point(7, 201);
+            this.lbl_ghiChu.Name = "lbl_ghiChu";
+            this.lbl_ghiChu.Size = new System.Drawing.Size(81, 25);
+            this.lbl_ghiChu.TabIndex = 19;
+            this.lbl_ghiChu.Text = "Ghi chú";
             // 
             // tableLayoutPanel1
             // 
-            this.tableLayoutPanel1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left) 
+            this.tableLayoutPanel1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)
             | System.Windows.Forms.AnchorStyles.Right)));
             this.tableLayoutPanel1.ColumnCount = 2;
             this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
@@ -172,7 +172,7 @@
             // 
             // btn_QLSV
             // 
-            this.btn_QLSV.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left) 
+            this.btn_QLSV.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)
             | System.Windows.Forms.AnchorStyles.Right)));
             this.btn_QLSV.BackColor = System.Drawing.Color.DodgerBlue;
             this.btn_QLSV.Location = new System.Drawing.Point(9, 580);
@@ -181,11 +181,10 @@
             this.btn_QLSV.TabIndex = 16;
             this.btn_QLSV.Text = "Quản lý Sinh viên";
             this.btn_QLSV.UseVisualStyleBackColor = false;
-            this.btn_QLSV.Click += new System.EventHandler(this.btn_QLSV_Click);
             // 
             // txb_tenLop
             // 
-            this.txb_tenLop.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            this.txb_tenLop.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
             | System.Windows.Forms.AnchorStyles.Right)));
             this.txb_tenLop.Location = new System.Drawing.Point(9, 157);
             this.txb_tenLop.Name = "txb_tenLop";
@@ -194,7 +193,7 @@
             // 
             // txb_maLophoc
             // 
-            this.txb_maLophoc.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            this.txb_maLophoc.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
             | System.Windows.Forms.AnchorStyles.Right)));
             this.txb_maLophoc.Location = new System.Drawing.Point(9, 83);
             this.txb_maLophoc.Name = "txb_maLophoc";
@@ -276,14 +275,13 @@
             this.ptb_Search.TabStop = false;
             this.ptb_Search.Click += new System.EventHandler(this.ptb_Search_Click);
             // 
-            // frm_QLLH
+            // uc_QLLH
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(928, 667);
             this.Controls.Add(this.splitContainer1);
-            this.Name = "frm_QLLH";
-            this.Text = "frm_QLLH";
+            this.Name = "uc_QLLH";
+            this.Size = new System.Drawing.Size(928, 667);
             this.Load += new System.EventHandler(this.frm_QLLH_Load);
             this.splitContainer1.Panel1.ResumeLayout(false);
             this.splitContainer1.Panel1.PerformLayout();
@@ -317,7 +315,7 @@
         private System.Windows.Forms.Panel pnl_function;
         private System.Windows.Forms.TextBox txb_SearchLH;
         private System.Windows.Forms.PictureBox ptb_Search;
-        private System.Windows.Forms.TextBox txb_siSo;
-        private System.Windows.Forms.Label lbl_siSo;
+        private System.Windows.Forms.TextBox txb_ghiChu;
+        private System.Windows.Forms.Label lbl_ghiChu;
     }
 }
